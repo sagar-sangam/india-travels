@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Packages</title>
+    <link rel="stylesheet" href="packages.css">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+     <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="media.css">
+</head>
+<body>
+    <header>
+        <div class="container-fluid gx-0">
+            <div class="row header1">
+                <div class="col-md-2 logoimage">
+                    <img src="image/logo.png" alt="logo">
+                </div>
+                <div class="col-md-2"></div>
+                <div class="col-md-8">
+                        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                        <div class="container-fluid">
+                            <!-- <a class="navbar-brand" href="#">Navbar</a> -->
+                            <button class="navbar-toggler " type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                            </button>
+                            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                            <div class="navbar-nav">
+                                <a class="nav-link active" aria-current="page" href="destination.html">Destination</a>
+                                <a class="nav-link active" aria-current="page" href="packages.html">Package</a>
+                                <a class="nav-link active" aria-current="page" href="festivals.html">Festival Tour</a>
+                                <a class="nav-link active" aria-current="page" href="#">Pilgrimage</a>
+                                <a class="nav-link active" aria-current="page" href="#">Luxry Trains</a>
+                                <a class="nav-link active" aria-current="page" href="#">Luxry Hotels</a>
+                                <a class="nav-link active" aria-current="page" href="#">Blogs</a>
+                                <!-- <a class="nav-link" href="#">Features</a>
+                                <a class="nav-link" href="#">Pricing</a>
+                                <a class="nav-link disabled" aria-disabled="true">Disabled</a> -->
+                            </div>
+                            </div>
+                        </div>
+                        </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+     <section>
+        <div class="container-fluids">
+            <div class="row">
+                 <div class="image">
+                        <img src="image/varanasi-package.jpg" alt="">
+                    </div>
+                <div class="col-md-12">
+                   
+                    <h1>Best <span id="package"></span> Custom & Group Tours</h1>
+                    <script>
+                        var i = 0;
+                        var txt = 'India Tour Packages';
+                        var speed = 150;
+                        function typeWriter() {
+                        if (i < txt.length) {
+                            document.getElementById("package").innerHTML += txt.charAt(i);
+                            i++;
+                            setTimeout(typeWriter, speed);
+                        } else {
+                            // After finishing typing, wait and then restart
+                            setTimeout(function() {
+                            i = 0;
+                            document.getElementById("package").innerHTML = "";
+                            typeWriter();
+                            }, 1500); // 1 second pause before restarting
+                        }
+                        }
+
+                        // Start typing when the page loads
+                        window.onload = typeWriter;
+                    </script>
+                    
+                </div>
+            </div>
+        </div>
+      
+    </section>
+    <section class="description">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-1"></div>
+                <div class="col-md-10">
+                    <p>India is a land of incredible diversity, where history, culture, spirituality, and natural beauty blend to offer unforgettable travel experiences. At IndiaTravel.com, we specialize in curated <b>India tour packages</b> that cater to all types of travelers—whether you’re looking for a luxury escape, cultural exploration, spiritual retreat, or thrilling adventure. From the majestic forts of Rajasthan to the serene backwaters of Kerala, and from the snow-capped Himalayas to the colorful chaos of Delhi and Mumbai, our <b> India holiday packages</b> are thoughtfully designed to bring you the best of this vibrant country.</p>
+                     <p>Our <b> India tours</b> include everything you need for a seamless journey—comfortable accommodations, expert guides, private transportation, and immersive local experiences. Whether you’re planning a family vacation, a romantic getaway, or a solo trip, we offer customizable packages to suit your interests and budget. Discover ancient temples, vibrant festivals, exotic wildlife, and warm hospitality across the Indian subcontinent. Let us help you plan your dream vacation with our trusted <b>India tour packages</b>, designed to create lasting memories and authentic experiences. Book your India adventure today!</p>
+                </div>
+                <div class="col-md-1"></div>
+
+            </div>
+         
+            
+        </div>
+    </section>
+    <section class="collections" >
+        <div class="container">
+             <h1>Popular Tour Packages of India</h1>
+            <div class="row">
+                <div class="col-md-1"></div>
+                <div class="col-md-3">
+                    <div class="box-image">
+                            <a href="#">
+                                    <img src="image/1.Agra_package.webp" alt="">
+                            </a> 
+                           
+                            <h5>Experience India’s most iconic destinations—Delhi, Agra, and Jaipur—in one thrilling journey. This classic India tour package includes visits to the majestic Taj Mahal, Amber Fort, and Qutub Minar. Enjoy comfortable hotels, guided city tours, and private transfers. Ideal for first-time travelers to India.</h5>
+
+                    </div>
+                </div>
+                
+                <div class="col-md-3">
+                    <div class="box-image">
+                            <a href="#">
+                                    <img src="image/1.Kerala_package.webp" alt="">
+                            </a> 
+                            
+                            <h5>Cruise through backwaters, relax in Munnar’s tea gardens, and enjoy the cultural charm of Kochi and Alleppey. This Kerala holiday package includes houseboat stays, Ayurvedic massages, and scenic drives with local guides.</h5>
+
+                    </div>
+                </div>
+                
+                <div class="col-md-3">
+                    <div class="box-image">
+                            <a href="#">
+                                    <img src="image/1.Darjeeling__package.webp" alt="">
+                            </a> 
+                           
+                            <h5>Explore the tea gardens of Darjeeling and the serene landscapes of Gangtok. This package offers hill-station charm, scenic toy train rides, monastery visits, and cozy hotel stays. Includes breakfast, transfers, and local sightseeing with expert guides.</h5>
+
+                    </div>
+                </div>
+                <div class="col-md-1"></div>
+                
+
+
+                <div class="col-md-1"></div>
+                <div class="col-md-3">
+                    <div class="box-image">
+                            <a href="#">
+                                    <img src="image/Varanasi-Ayodhya-Tour__package.webp" alt="">
+                            </a> 
+                           
+                            <h5>Witness spiritual India with holy ghats, Ganga aarti, and temples of Varanasi and Ayodhya. Includes cultural walks, heritage stays, and spiritual storytelling</h5>
+
+                    </div>
+                </div>
+                
+                <div class="col-md-3">
+                    <div class="box-image">
+                            <a href="#">
+                                    <img src="image/1.Assam_package.webp" alt="">
+                            </a> 
+                            
+                            <h5>Sail through the Brahmaputra and the mangrove forests of the Sunderbans. Witness unique wildlife, tribal cultures, and riverside temples. This luxury cruise package includes onboard meals, cabins, excursions, and naturalist guides.</h5>
+
+                    </div>
+                </div>
+                
+                <div class="col-md-3">
+                    <div class="box-image">
+                            <a href="#">
+                                    <img src="image/1.Ladakh_package.webp" alt="">
+                            </a> 
+                           
+                            <h5>Embark on a high-altitude adventure through Leh, Nubra Valley, and Pangong Lake. This Ladakh tour includes mountain passes, monasteries, homestays, and jeep safaris. Ideal for thrill-seekers and nature enthusiast</h5>
+
+                    </div>
+                </div>
+                <div class="col-md-1"></div>
+               <div class="col-md-1"></div>
+                <div class="col-md-3">
+                    <div class="box-image">
+                            <a href="#">
+                                    <img src="image/1.Agra_package.webp" alt="">
+                            </a> 
+                           
+                            <h5>Experience India’s most iconic destinations—Delhi, Agra, and Jaipur—in one thrilling journey. This classic India tour package includes visits to the majestic Taj Mahal, Amber Fort, and Qutub Minar. Enjoy comfortable hotels, guided city tours, and private transfers. Ideal for first-time travelers to India.</h5>
+
+                    </div>
+                </div>
+                
+                <div class="col-md-3">
+                    <div class="box-image">
+                            <a href="#">
+                                    <img src="image/1.Kerala_package.webp" alt="">
+                            </a> 
+                            
+                            <h5>Cruise through backwaters, relax in Munnar’s tea gardens, and enjoy the cultural charm of Kochi and Alleppey. This Kerala holiday package includes houseboat stays, Ayurvedic massages, and scenic drives with local guides.</h5>
+
+                    </div>
+                </div>
+                
+                <div class="col-md-3">
+                    <div class="box-image">
+                            <a href="#">
+                                    <img src="image/1.Darjeeling__package.webp" alt="">
+                            </a> 
+                           
+                            <h5>Explore the tea gardens of Darjeeling and the serene landscapes of Gangtok. This package offers hill-station charm, scenic toy train rides, monastery visits, and cozy hotel stays. Includes breakfast, transfers, and local sightseeing with expert guides.</h5>
+
+                    </div>
+                </div>
+                <div class="col-md-1"></div>
+                
+
+
+                <div class="col-md-1"></div>
+                <div class="col-md-3">
+                    <div class="box-image">
+                            <a href="#">
+                                    <img src="image/Varanasi-Ayodhya-Tour__package.webp" alt="">
+                            </a> 
+                           
+                            <h5>Witness spiritual India with holy ghats, Ganga aarti, and temples of Varanasi and Ayodhya. Includes cultural walks, heritage stays, and spiritual storytelling</h5>
+
+                    </div>
+                </div>
+                
+                <div class="col-md-3">
+                    <div class="box-image">
+                            <a href="#">
+                                    <img src="image/1.Assam_package.webp" alt="">
+                            </a> 
+                            
+                            <h5>Sail through the Brahmaputra and the mangrove forests of the Sunderbans. Witness unique wildlife, tribal cultures, and riverside temples. This luxury cruise package includes onboard meals, cabins, excursions, and naturalist guides.</h5>
+
+                    </div>
+                </div>
+                
+                <div class="col-md-3">
+                    <div class="box-image">
+                            <a href="#">
+                                    <img src="image/1.Ladakh_package.webp" alt="">
+                            </a> 
+                           
+                            <h5>Embark on a high-altitude adventure through Leh, Nubra Valley, and Pangong Lake. This Ladakh tour includes mountain passes, monasteries, homestays, and jeep safaris. Ideal for thrill-seekers and nature enthusiast</h5>
+
+                    </div>
+                </div>
+                <div class="col-md-1"></div>
+               
+            
+                
+            </div>
+        </div>
+       
+
+    </section>
+    <footer class="footer">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-md-1"></div>
+                <div class="col-md-4">
+                    <img src="image/logo.png" alt="">
+                    <p>India Travel is a gateway of information and services for travelers who want to get to know India a little bit better</p>
+                    <div class="social-media">
+                        <div class="icon">
+                            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                            
+                        </div>
+                        <div class="icon">
+                            <a href="#"><i class="fa-brands fa-square-x-twitter"></i></a>
+                        </div>
+                        <div class="icon">
+                           <a href="#"> <i class="fa-brands fa-linkedin"></i></a>
+                        </div>
+                        <div class="icon">
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        </div>
+                        <div class="icon">
+                           <a href="#"> <i class="fa-brands fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <h4>Useful Link</h4>
+                    <ul>
+                        <a href="#">
+                            <li>
+                                Home
+                            </li>
+                        </a>
+                         <a href="#">
+                            <li>
+                                About US    
+                            </li>
+                        </a>
+                         <a href="#">
+                            <li>
+                                Tour Package
+                            </li>
+                        </a>
+                         <a href="#">
+                            <li>
+                                Destination 
+                            </li>
+                        </a>
+                         <a href="#">
+                            <li>
+                                Blogs
+                            </li>
+                        </a>
+                        <a href="#">
+                            <li>
+                                Destination Wedding
+                            </li>
+                        </a>
+                    </ul>
+                    <button id="send-query"><a href="#">Send Query</a></button>
+                </div>
+                <!-- <div class="col-md-1"></div> -->
+                <div class="col-md-3 ">
+                    <h4>Contact</h4>
+                    <a href="#"><i class="fa-solid fa-location-dot"></i>      New Delhi,India</a> <br>
+                    <i class="fa-solid fa-envelope"></i>      <a href="mailto:info@indiatravel.com">info@indiatravel.com</a>
+                    <h4 id="whatsapp">whatsapp</h4>
+                    <i class="fa-brands fa-whatsapp"></i>      <a href="tel:9801487344">9801487344</a>
+
+                </div>
+                <div class="col-md-1"></div>
+
+
+            </div>
+            <hr id="hr-footer">
+            <div class="row disclaimer">
+                <div class="col-md-1"></div>
+                <div class="col-md-4">
+                    <span><a href="#">Disclaimar</a></span>
+                    <span><a href="#">Network Website</a></span>
+                    <span><a href="#">Travel Tips</a></span>
+                    
+                </div>
+                <div class="col-md-8"></div>
+
+            </div>
+
+            <div class="row last">
+                <div class="col">
+                    <p>Copyright © 2025 India Travel. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

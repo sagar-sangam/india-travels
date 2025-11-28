@@ -1,0 +1,71 @@
+@media screen and (max-width:768px){
+        .header1{
+            background-color: transparent !important;
+        }
+        .logoimage{
+            width: 100%;
+            height: 1%;
+            
+        }
+        .logoimage img{
+            max-width: 240px;
+        }
+        .navbar{
+        
+            background-color: transparent !important;
+            margin-right: 0%;
+        }
+        .navbar a{
+            color: black !important;
+            background-color:white;
+            /* float:right; */
+            
+            
+        }
+        .navbar a:hover{
+        color: blue !important;
+        }
+        .header1 img{
+            margin:3%;
+            margin-bottom: 0%;
+
+        }
+
+        .slide-inner h2{
+            font-size: 34px;
+            color:white;
+   
+        }
+
+        .slide-inner .contact{
+            display: none;
+        }
+    
+    /* Responsive */
+    @media (max-width: 992px) {
+      .popular-tour-item { flex: 0 0 50%; } /* 2 items visible */
+    }
+    @media (max-width: 576px) {
+      .popular-tour-item { flex: 0 0 100%; } /* 1 item visible */
+    }
+    
+    .popular-tour-track {
+      display: flex;
+      gap: 20px;
+      animation: scroll-left 20s linear infinite;
+    }
+
+    .carousel-inner h1{
+            font-size: 20px;
+        }
+        .carousel-inner h2{
+            font-size: 10px;
+        }
+        .carousel-inner a .buttons{
+            /* position: absolute; */
+            width: 122%;
+            right:20% !important;
+        }
+        
+}
+

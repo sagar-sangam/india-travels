@@ -1,0 +1,51 @@
+.image{
+    height: 400px;
+    /* width: 100%; */
+    background-color:black;
+}
+.image img{
+    height: 100%;
+    width: 100%;
+    opacity:0.4;
+    position: relative;
+}
+
+.row h1{
+    position: absolute;
+    top: 45%;
+    left: 5%;
+    color: white;
+}
+ #destination {
+      font-family: 'Arial', sans-serif; /* Change to your preferred font */
+      color: #FF5733; /* Change to your preferred color */
+      /* font-size: 24px; Optional: adjust font size */
+    }
+.box-image{
+    text-align: center;
+    margin-bottom: 10%;
+}
+.box-image img{
+    height: 70%;
+    width: 70%;
+    margin-top: 10%;
+    border: solid 0px ;
+    border-radius: 10px;
+}
+.box-image p {
+    font-size: 1.7rem;
+    text-align: center;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+}
+.box-image p a:link ,.box-image p a:visited{
+    text-decoration: none;
+    color:black;
+}
+.box-image h5{
+    font-weight:lighter;
+    font-size: 1rem;
+    text-align:center;
+    font-family:'Times New Roman', Times, serif;
+    
+}

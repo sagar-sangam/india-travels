@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="media.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header >
+        <div class="container-fluide gx-0">
+            <div class="row header1">
+                <div class="col-md-2 logoimage">
+                    <img src="image/logo.png" alt="logo">
+                </div>
+                <div class="col-md-2"></div>
+                <div class="col-md-8">
+                        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                        <div class="container-fluid">
+                            <!-- <a class="navbar-brand" href="#">Navbar</a> -->
+                            <button class="navbar-toggler " type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                            </button>
+                            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                            <div class="navbar-nav">
+                                <a class="nav-link active" aria-current="page" href="destination.html">Destination</a>
+                                <a class="nav-link active" aria-current="page" href="packages.html">Package</a>
+                                <a class="nav-link active" aria-current="page" href="festival.html">Festival Tour</a>
+                                <a class="nav-link active" aria-current="page" href="#">Pilgrimage</a>
+                                <a class="nav-link active" aria-current="page" href="#">Luxry Trains</a>
+                                <a class="nav-link active" aria-current="page" href="#">Luxry Hotels</a>
+                                <a class="nav-link active" aria-current="page" href="#">Blogs</a>
+                                <!-- <a class="nav-link" href="#">Features</a>
+                                <a class="nav-link" href="#">Pricing</a>
+                                <a class="nav-link disabled" aria-disabled="true">Disabled</a> -->
+                            </div>
+                            </div>
+                        </div>
+                        </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section>
+        <div class="container-fluid ">
+            <div class="row">
+                <div class="col">
+                    <div id="carouselExampleRide" class="carousel slide" data-bs-ride="true">
+                    <div class="carousel-inner slide-inner">
+                        <div class="carousel-item active slide-item ">
+                            <img src="image/Taj_mahal.webp" class="d-block w-100" alt="...">
+                            <h2>Explore India with Our Package</p>
+                            <h1>Explore India ,<br>Festival & Culture</h1>
+                            <div class="contact">
+                                <a href="#">Contact US </a> 
+                                <a id="package" href="#">Packages</a> 
+                            </div>
+                        </div>
+
+                        <div class="carousel-item  slide-item">
+                                <img src="image/luxry-hotels.jpg" class="d-block w-100" alt="...">
+                                    <h2>Explore India with Our Package</p>
+                                    <h1>Experience Unique and Luxry ,<br>Hotels in India</h1>
+                                    <div class="contact">
+                                        <a href="#">Contact US </a> 
+                                        <a id="package" href="#">Packages</a> 
+                                    </div>
+                        </div>
+                        <div class="carousel-item  slide-item">
+                        <img src="image//luxry-train.webp" class="d-block w-100" alt="...">
+                            <h2>Explore India with Our Package</p>
+                            <h1>Experience Luxry Trains of  ,<br>India</h1>
+                            <div class="contact">
+                                <a href="#">Contact US </a> 
+                                <a id="package" href="#">Packages</a> 
+                            </div> 
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                    </div>
+                </div>
+            </div>
+                    
+        </div>
+    </section>
+    <section class="popular-tour">
+        <div class="container-fluide">
+            <div class="row">
+                <div class="col-md-12">
+                    <h2>Most <span id="popular"></span> India..</h2>
+                     <script>
+                    var i = 0;
+                    var txt = 'Popular Tour of ';
+                    var speed = 150;
+                    function typeWriter() {
+                    if (i < txt.length) {
+                        document.getElementById("popular").innerHTML += txt.charAt(i);
+                        i++;
+                        setTimeout(typeWriter, speed);
+                    }else{
+                            // After finishing typing, wait and then restart
+                            setTimeout(function() {
+                            i = 0;
+                            document.getElementById("popular").innerHTML = "";
+                            typeWriter();
+                            }, 1500); // 1 second pause before restarting
+                         }   
+                    }
+
+                    // Start typing when the page loads
+                    window.onload = typeWriter;
+                    </script>
+                    
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-1"></div>
+                <div class="col-md-10">
+                  <div class="popular-tour-area">
+                        <div class="popular-tour-track">
+                        
+                            <div class="popular-tour-item">
+                                <a href="#"><img src="image/meghalaya.webp" alt="Meghalaya"></a>
+                                
+                            </div>
+
+                            <div class="popular-tour-item">
+                                <a href="#"><img src="image/tajmahal.webp" alt="Golden Triangle"></a>
+                            
+                            </div>
+
+                            <div class="popular-tour-item">
+                                <a href="#"><img src="image/ladakh.webp" alt="Ladakh"></a>
+                            
+                            </div>
+
+                            <div class="popular-tour-item">
+                                <a href="#"><img src="image/kerala.webp" alt="Kerala"></a>
+                                
+                            </div>
+
+                            <div class="popular-tour-item">
+                                <a href="#"><img src="image/rajasthan.webp" alt="Rajasthan"></a>
+                                
+                            </div>
+
+                            <!-- duplicate items for infinite loop -->
+                            <div class="popular-tour-item">
+                                <a href="#"></a><img src="image/meghalaya.webp" alt="Meghalaya">
+                                
+                            </div>
+                            <div class="popular-tour-item">
+                                <a href="#"><img src="image/tajmahal.webp" alt="Golden Triangle"></a>
+                                
+                            </div>
+                            <div class="popular-tour-item">
+                                <a href="#"><img src="image/ladakh.webp" alt="Ladakh"></a>
+                            
+                            </div>
+
+                        </div>
+                 </div>
+                    
+                </div>
+                <div class="col-md-1"></div>
+                
+                          
+            </div>
+        </div>
+    </section>
+    <section class="program">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col featuredtext">
+                    <h2>Our Featured Program of The Month</h2>
+                    
+
+                </div>
+
+            </div>
+            <div class="row">
+                <div class="col">
+                  <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner program-inner">
+                    <div class="carousel-item active program-item">
+                    <img src="image/Chardham-Yatr.webp" class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                    <img src="image/Karnataka-tour-Packages-4.webp" class="d-block w-100" alt="...">
+                    </div>
+                    <div class="carousel-item">
+                    <img src="image/Leh-Ladakh-Tour-Package.webp" class="d-block w-100" alt="...">
+                    </div>
+                </div>
+                </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="popular-tour">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-md-5">
+                    <h2>Experience Luxry Train in India</h2>
+                    
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-1"></div>
+                <div class="col-md-10">
+                    <div class="popular-tour-area">
+                        <div class="popular-tour-track">
+                        
+                            <div class="popular-tour-item">
+                                <a href="#"><img src="image/Maharajas-Express-Train-in-India.webp" alt="Maharaja"></a>
+                                
+                            </div>
+
+                            <div class="popular-tour-item">
+                                <a href="#"><img src="image/Deccan-Odyssey-Train-in-India.webp" alt="Decaan"></a>
+                            
+                            </div>
+
+                            <div class="popular-tour-item">
+                                <a href="#"><img src="image/Palace-on-Wheels-Train-in-India.webp" alt="palace of wheels"></a>
+                            
+                            </div>
+
+                            <div class="popular-tour-item">
+                                <a href="#"><img src="image/The-Golden-Chariot-Train.webp" alt="golden chairot"></a>
+                                
+                            </div>
+
+                            
+
+                            <!-- duplicate items for infinite loop -->
+                            <div class="popular-tour-item">
+                                <a href="#"><img src="image/Maharajas-Express-Train-in-India.webp" alt="Maharaja"></a>
+                                
+                            </div>
+
+                            <div class="popular-tour-item">
+                                <a href="#"><img src="image/Deccan-Odyssey-Train-in-India.webp" alt="Decaan"></a>
+                            
+                            </div>
+
+                            <div class="popular-tour-item">
+                                <a href="#"><img src="image/Palace-on-Wheels-Train-in-India.webp" alt="palace of wheels"></a>
+                            
+                            </div>
+
+                            <div class="popular-tour-item">
+                                <a href="#"><img src="image/The-Golden-Chariot-Train.webp" alt="golden chairot"></a>
+                                
+                            </div>
+
+                        </div>
+                    </div>
+                    
+                </div>
+                <div class="col-md-1"></div>
+                       
+                                                
+                
+            </div>
+        </div>
+    </section>
+    <section class="Destination-area">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col">
+                    <h2>Recommended Destination of the Month</h2>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-1"></div>
+                <div class="col-md-10">
+                     <div class="popular-tour-area">
+                        <div class="popular-tour-track">
+                        
+                            <div class="popular-tour-item">
+                                <a href="#"><img src="image/Rishikesh-best-places-to-visit-in-india.webp" alt="Rishikesh"></a>
+                                
+                            </div>
+
+                            <div class="popular-tour-item">
+                                <a href="#"><img src="image/Darjeeling-best-places-to-visit-in-india.webp" alt="Darjleeging"></a>
+                            
+                            </div>
+
+                            <div class="popular-tour-item">
+                                <a href="#"><img src="image/Gangtok-best-places-to-visit-in-india.webp" alt="gangtok"></a>
+                            
+                            </div>
+
+                            <div class="popular-tour-item">
+                                <a href="#"><img src="image/Pelling-best-places-to-visit-in-india.webp" alt="pellingg"></a>
+                                
+                            </div>
+
+                            <div class="popular-tour-item">
+                                <a href="#"><img src="image/Udaipur-best-places-to-visit-in-india.webp" alt="Udaipur"></a>
+                                
+                            </div>
+
+                            
+
+                            <!-- duplicate items for infinite loop -->
+                            <div class="popular-tour-item">
+                                <a href="#"><img src="image/Rishikesh-best-places-to-visit-in-india.webp" alt="Rishikesh"></a>
+                                
+                            </div>
+
+                            <div class="popular-tour-item">
+                                <a href="#"><img src="image/Darjeeling-best-places-to-visit-in-india.webp" alt="Darjleeging"></a>
+                            
+                            </div>
+
+                            <div class="popular-tour-item">
+                                <a href="#"><img src="image/Gangtok-best-places-to-visit-in-india.webp" alt="gangtok"></a>
+                            
+                            </div>
+
+                            <div class="popular-tour-item">
+                                <a href="#"><img src="image/Pelling-best-places-to-visit-in-india.webp" alt="pellingg"></a>
+                                
+                            </div>
+
+                            <div class="popular-tour-item">
+                                <a href="#"><img src="image/Udaipur-best-places-to-visit-in-india.webp" alt="Udaipur"></a>
+                                
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-1"></div>
+            </div>
+            
+        </div>
+    </section>
+    <section class="testinomial">
+        <div class="container">
+            
+            <div class="row">
+                <div class="col">
+                     <h1>A Legacy of <b>Happy Customer</b></h1>
+                    <p>Creating unforgettable journeys that turn travelers into lifelong storytellers</p>
+                </div>
+                <div class="row">
+                    <!-- <div class="col-md-1"></div> -->
+                    <!-- <div class="col-md-12"><iframe src="demo.html" frameborder="0"></iframe></div> -->
+                    <!-- <dfiv class="col-md-1"></div> -->
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+
+    <section class="latest-travel">
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <h1>Our Latest Travel Stories</h1>
+                </div>
+            </div>
+            <div class="row ">
+                <div class="col-md-4 gx-0 ">
+                    <div class="image">
+                         <img src="image/Bodh-gaya-Pilgrimage-india-Buddhist-Tour.webp" alt="">
+                         <a href="#">
+                            <div id="box1">
+                            <p>Bihar</p>
+
+                         </div>
+                         </a>
+                         <a href="#">
+                            <div id="box2">
+                            <p>Bodh Gaya</p>  
+                         </div>
+                         </a>
+                         
+                    </div>
+                   
+                    <p>August 11,2025</p>
+                    <h3><a href="#">Bodh Gaya Pilgrimage – Where Buddha Attained Enlightenment | India…</a></h3>
+                    <hr class="hr">
+                </div>
+                <div class="col-md-4">
+                    <div class="image">
+                        <img src="image/Best-Time-to-Visit-India-from-the-UK.webp" alt="">
+                        <a href="#">
+                            <div id="box1">
+                            <p>Blogs</p>
+
+                         </div>
+                         </a>
+                         <!-- <a href="#">
+                            <div id="box2">
+                            <p>Bodh Gaya</p>  
+                         </div>
+                         </a> -->
+                    </div>
+                    <p>August 11,2025</p>
+                    <h3><a href="#">Best Time to Visit India from the UK…</a></h3>
+                    <hr class="hr">
+                    
+                </div>
+                <div class="col-md-4 ">
+                    <div class="image">
+                        <img src="image/India-Tour-from-South-Korea.webp" alt="">
+                        <a href="#">
+                            <div id="box1">
+                            <p>Blogs</p>
+
+                         </div>
+                         </a>
+                         <!-- <a href="#">
+                            <div id="box2">
+                            <p>Bodh Gaya</p>  
+                         </div>
+                         </a> -->
+
+                    </div>
+                    
+                    <p>August 11,2025</p>
+                    <h3><a href="#">South Korea to India: A Life-Changing Buddha Pilgrimage Tour</a></h3>
+                    <hr class="hr" >
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <footer class="footer">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-md-1"></div>
+                <div class="col-md-4">
+                    <img src="image/logo.png" alt="">
+                    <p>IndiaTravel is a gateway of information and services for travelers who want to get to know India a little bit better</p>
+                    <div class="social-media">
+                        <div class="icon">
+                            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                            
+                        </div>
+                        <div class="icon">
+                            <a href="#"><i class="fa-brands fa-square-x-twitter"></i></a>
+                        </div>
+                        <div class="icon">
+                           <a href="#"> <i class="fa-brands fa-linkedin"></i></a>
+                        </div>
+                        <div class="icon">
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        </div>
+                        <div class="icon">
+                           <a href="#"> <i class="fa-brands fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <h4>Useful Link</h4>
+                    <ul>
+                        <a href="#">
+                            <li>
+                                Home
+                            </li>
+                        </a>
+                         <a href="#">
+                            <li>
+                                About US    
+                            </li>
+                        </a>
+                         <a href="#">
+                            <li>
+                                Tour Package
+                            </li>
+                        </a>
+                         <a href="#">
+                            <li>
+                                Destination 
+                            </li>
+                        </a>
+                         <a href="#">
+                            <li>
+                                Blogs
+                            </li>
+                        </a>
+                        <a href="#">
+                            <li>
+                                Destination Wedding
+                            </li>
+                        </a>
+                    </ul>
+                    <button id="send-query"><a href="#">Send Query</a></button>
+                </div>
+                <!-- <div class="col-md-1"></div> -->
+                <div class="col-md-3 ">
+                    <h4>Contact</h4>
+                    <a href="#"><i class="fa-solid fa-location-dot"></i>      New Delhi,India</a> <br>
+                    <i class="fa-solid fa-envelope"></i>      <a href="mailto:info@indiatravel.com">info@indiatravel.com</a>
+                    <h4 id="whatsapp">whatsapp</h4>
+                    <i class="fa-brands fa-whatsapp"></i>      <a href="tel:9801487344">9801487344</a>
+
+                </div>
+                <div class="col-md-1"></div>
+
+
+            </div>
+            <hr id="hr-footer">
+            <div class="row disclaimer">
+                <div class="col-md-1"></div>
+                <div class="col-md-4">
+                    <span><a href="#">Disclaimar</a></span>
+                    <span><a href="#">Network Website</a></span>
+                    <span><a href="#">Travel Tips</a></span>
+                    
+                </div>
+                <div class="col-md-8"></div>
+
+            </div>
+
+            <div class="row last">
+                <div class="col">
+                    <p>Copyright © 2025 India Travel. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+</body>
+</html>

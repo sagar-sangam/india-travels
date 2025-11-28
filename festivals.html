@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Festival</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+     <link rel="stylesheet" href="festival.css">
+     <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="media.css">
+</head>
+<body>
+     <header >
+        <div class="container-fluid gx-0">
+            <div class="row header1">
+                <div class="col-md-2 logoimage">
+                    <img src="image/logo.png" alt="logo">
+                </div>
+                <div class="col-md-2"></div>
+                <div class="col-md-8">
+                        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                        <div class="container-fluid">
+                            <!-- <a class="navbar-brand" href="#">Navbar</a> -->
+                            <button class="navbar-toggler " type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                            </button>
+                            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                            <div class="navbar-nav">
+                                <a class="nav-link active" aria-current="page" href="destination.html">Destination</a>
+                                <a class="nav-link active" aria-current="page" href="packages.html">Package</a>
+                                <a class="nav-link active" aria-current="page" href="festivals.html">Festival Tour</a>
+                                <a class="nav-link active" aria-current="page" href="#">Pilgrimage</a>
+                                <a class="nav-link active" aria-current="page" href="#">Luxry Trains</a>
+                                <a class="nav-link active" aria-current="page" href="#">Luxry Hotels</a>
+                                <a class="nav-link active" aria-current="page" href="#">Blogs</a>
+                                <!-- <a class="nav-link" href="#">Features</a>
+                                <a class="nav-link" href="#">Pricing</a>
+                                <a class="nav-link disabled" aria-disabled="true">Disabled</a> -->
+                            </div>
+                            </div>
+                        </div>
+                        </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <section>
+        <div class="container-fluids">
+            <div class="row">
+                 <div class="image">
+                        <img src="image/festivals.webp" alt="">
+                    </div>
+                <div class="col-md-12">
+                   
+                    <h1>Best <span id="festival"></span> of India</h1>
+                    <script>
+                    var i = 0;
+                    var txt = 'Festival Tours';
+                    var speed = 150;
+                    function typeWriter() {
+                    if (i < txt.length) {
+                        document.getElementById("festival").innerHTML += txt.charAt(i);
+                        i++;
+                        setTimeout(typeWriter, speed);
+                    } else {
+                        // After finishing typing, wait and then restart
+                        setTimeout(function() {
+                        i = 0;
+                        document.getElementById("festival").innerHTML = "";
+                        typeWriter();
+                        }, 1500); // 1 second pause before restarting
+                    }
+                    }
+
+                    // Start typing when the page loads
+                    window.onload = typeWriter;
+                    </script>
+                    
+                </div>
+            </div>
+        </div>
+      
+    </section>
+     <section class="description">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-1"></div>
+                <div class="col-md-10">
+                    <h3>Festival Tour of India</h3>
+                    <p>Lets Discover Indian Festival with Our Festival Tour in India package, where every needed detail for American, Canadian, European and other international tourists, is presented for you. Let yourself get immersed in the colorful weave of celebrations that are India. With the range of colors from Holi to the display of Diwali lights, our website will carry you through a fascinating trip of India’s most respected festivals.</p>
+                    <p>At India Travel, we are experts in designing tours that would give you a real experience of India and its lifestyle. Whether you’re in search of the thrill of Holi, the devotion of Diwali, or the cultural Fair you’ll have a time you will never forget with the true experience and warm hospitality.</p>
+                    <p>Be the part of us during the celebration of life, love, and unity on the fruits of varied Indian festivals.</p>
+                </div>
+                <div class="col-md-1"></div>
+
+            </div>
+         
+            
+        </div>
+    </section>
+    <section class="collections">
+        <div class="container">
+            <div class="row">
+                <!-- <div class="col-md-1"></div> -->
+                <div class="col-md-3">
+                    <a href="#">
+                        <div class="box-area">
+                        <img src="image/Holi-Festival-2.webp" alt="">
+                    </div>
+                    
+                    </a>
+                </div>
+                <div class="col-md-3">
+                    <a href="#">
+                        <div class="box-area">
+                        <img src="image/Hemis-Festival.webp" alt="">
+                    </div>
+                    
+                    </a>
+                </div>
+                <div class="col-md-3">
+                    <a href="#">
+                        <div class="box-area">
+                        <img src="image/Aoleang-Monyu-Festival.webp" alt="">
+                    </div>
+                    
+                    </a>
+                </div>
+                <!-- <div class="col-md-1"></div> -->
+                 <div class="col-md-3">
+                    <a href="#">
+                        <div class="box-area">
+                        <img src="image/Hornbill-Festival-Package.webp" alt="">
+                    </div>
+                    
+                    </a>
+                </div>
+                <div class="col-md-1"></div>
+                
+               
+            </div>
+        </div>
+    </section>
+   
+     <footer class="footer">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-md-1"></div>
+                <div class="col-md-4">
+                    <img src="image/logo.png" alt="">
+                    <p>IndiaTravel is a gateway of information and services for travelers who want to get to know India a little bit better</p>
+                    <div class="social-media">
+                        <div class="icon">
+                            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                            
+                        </div>
+                        <div class="icon">
+                            <a href="#"><i class="fa-brands fa-square-x-twitter"></i></a>
+                        </div>
+                        <div class="icon">
+                           <a href="#"> <i class="fa-brands fa-linkedin"></i></a>
+                        </div>
+                        <div class="icon">
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        </div>
+                        <div class="icon">
+                           <a href="#"> <i class="fa-brands fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <h4>Useful Link</h4>
+                    <ul>
+                        <a href="#">
+                            <li>
+                                Home
+                            </li>
+                        </a>
+                         <a href="#">
+                            <li>
+                                About US    
+                            </li>
+                        </a>
+                         <a href="#">
+                            <li>
+                                Tour Package
+                            </li>
+                        </a>
+                         <a href="#">
+                            <li>
+                                Destination 
+                            </li>
+                        </a>
+                         <a href="#">
+                            <li>
+                                Blogs
+                            </li>
+                        </a>
+                        <a href="#">
+                            <li>
+                                Destination Wedding
+                            </li>
+                        </a>
+                    </ul>
+                    <button id="send-query"><a href="#">Send Query</a></button>
+                </div>
+                <!-- <div class="col-md-1"></div> -->
+                <div class="col-md-3 ">
+                    <h4>Contact</h4>
+                    <a href="#"><i class="fa-solid fa-location-dot"></i>      New Delhi,India</a> <br>
+                    <i class="fa-solid fa-envelope"></i>      <a href="mailto:info@indiatravel.com">info@indiatravel.com</a>
+                    <h4 id="whatsapp">whatsapp</h4>
+                    <i class="fa-brands fa-whatsapp"></i>      <a href="tel:9801487344">9801487344</a>
+
+                </div>
+                <div class="col-md-1"></div>
+
+
+            </div>
+            <hr id="hr-footer">
+            <div class="row disclaimer">
+                <div class="col-md-1"></div>
+                <div class="col-md-4">
+                    <span><a href="#">Disclaimar</a></span>
+                    <span><a href="#">Network Website</a></span>
+                    <span><a href="#">Travel Tips</a></span>
+                    
+                </div>
+                <div class="col-md-8"></div>
+
+            </div>
+
+            <div class="row last">
+                <div class="col">
+                    <p>Copyright © 2025 India Travel. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

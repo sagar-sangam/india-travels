@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Testimonial Carousel</title>
+    
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans|Bitter" rel="stylesheet">
+    
+    <style>
+        .carousel-showmanymoveone .carousel-control {
+            width: 4%;
+            background-image: none;
+        }
+        .carousel-showmanymoveone .carousel-control.left {
+            margin-left: 15px;
+        }
+        .carousel-showmanymoveone .carousel-control.right {
+            margin-right: 15px;
+        }
+        .carousel-showmanymoveone .cloneditem-1,
+        .carousel-showmanymoveone .cloneditem-2,
+        .carousel-showmanymoveone .cloneditem-3 {
+            display: none;
+        }
+        @media all and (min-width: 768px) {
+            .carousel-showmanymoveone .carousel-inner > .active.left,
+            .carousel-showmanymoveone .carousel-inner > .prev {
+                left: -50%;
+            }
+            .carousel-showmanymoveone .carousel-inner > .active.right,
+            .carousel-showmanymoveone .carousel-inner > .next {
+                left: 50%;
+            }
+            .carousel-showmanymoveone .carousel-inner > .left,
+            .carousel-showmanymoveone .carousel-inner > .prev.right,
+            .carousel-showmanymoveone .carousel-inner > .active {
+                left: 0;
+            }
+            .carousel-showmanymoveone .carousel-inner .cloneditem-1 {
+                display: block;
+            }
+        }
+        @media all and (min-width: 768px) and (transform-3d), all and (min-width: 768px) and (-webkit-transform-3d) {
+            .carousel-showmanymoveone .carousel-inner > .item.active.right,
+            .carousel-showmanymoveone .carousel-inner > .item.next {
+                -webkit-transform: translate3d(50%, 0, 0);
+                transform: translate3d(50%, 0, 0);
+                left: 0;
+            }
+            .carousel-showmanymoveone .carousel-inner > .item.active.left,
+            .carousel-showmanymoveone .carousel-inner > .item.prev {
+                -webkit-transform: translate3d(-50%, 0, 0);
+                transform: translate3d(-50%, 0, 0);
+                left: 0;
+            }
+            .carousel-showmanymoveone .carousel-inner > .item.left,
+            .carousel-showmanymoveone .carousel-inner > .item.prev.right,
+            .carousel-showmanymoveone .carousel-inner > .item.active {
+                -webkit-transform: translate3d(0, 0, 0);
+                transform: translate3d(0, 0, 0);
+                left: 0;
+            }
+        }
+        @media all and (min-width: 992px) {
+            .carousel-showmanymoveone .carousel-inner > .active.left,
+            .carousel-showmanymoveone .carousel-inner > .prev {
+                left: -25%;
+            }
+            .carousel-showmanymoveone .carousel-inner > .active.right,
+            .carousel-showmanymoveone .carousel-inner > .next {
+                left: 25%;
+            }
+            .carousel-showmanymoveone .carousel-inner > .left,
+            .carousel-showmanymoveone .carousel-inner > .prev.right,
+            .carousel-showmanymoveone .carousel-inner > .active {
+                left: 0;
+            }
+            .carousel-showmanymoveone .carousel-inner .cloneditem-2,
+            .carousel-showmanymoveone .carousel-inner .cloneditem-3 {
+                display: block;
+            }
+        }
+        @media all and (min-width: 992px) and (transform-3d), all and (min-width: 992px) and (-webkit-transform-3d) {
+            .carousel-showmanymoveone .carousel-inner > .item.active.right,
+            .carousel-showmanymoveone .carousel-inner > .item.next {
+                -webkit-transform: translate3d(25%, 0, 0);
+                transform: translate3d(25%, 0, 0);
+                left: 0;
+            }
+            .carousel-showmanymoveone .carousel-inner > .item.active.left,
+            .carousel-showmanymoveone .carousel-inner > .item.prev {
+                -webkit-transform: translate3d(-25%, 0, 0);
+                transform: translate3d(-25%, 0, 0);
+                left: 0;
+            }
+            .carousel-showmanymoveone .carousel-inner > .item.left,
+            .carousel-showmanymoveone .carousel-inner > .item.prev.right,
+            .carousel-showmanymoveone .carousel-inner > .item.active {
+                -webkit-transform: translate3d(0, 0, 0);
+                transform: translate3d(0, 0, 0);
+                left: 0;
+            }
+        }
+        
+        /* Testimonial-specific styles */
+        .testimonial-container {
+            margin-top: 50px;
+            margin-bottom: 50px;
+        }
+        .testimonial-card {
+            border: 1px solid #ddd;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            margin-bottom: 20px;
+            min-height: 250px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .testimonial-card p {
+            font-style: italic;
+            font-size: 16px;
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        .testimonial-card .author-info {
+            margin-top: auto;
+        }
+        .testimonial-card .author-img {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 10px;
+        }
+        .testimonial-card h4 {
+            margin: 0;
+            color: #333;
+            font-size: 18px;
+        }
+        .testimonial-card small {
+            color: #888;
+            font-size: 14px;
+            display: block;
+        }
+        
+    </style>
+</head>
+<body>
+
+    <div class="container testimonial-container">
+        <div class="row">                                                               
+            <div class="col-md-12 text-center">
+                <h2>Our Customer Testimonials</h2>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-12">
+                <div class="carousel carousel-showmanymoveone slide" id="testimonial-carousel" data-interval="3000">
+                    <div class="carousel-inner">
+                        <div class="item active">
+                            <div class="col-xs-12 col-sm-6 col-md-3">
+                                <div class="testimonial-card">
+                                    <p>"This is a fantastic product that exceeded all my expectations. The user interface is intuitive and the features are exactly what I needed."</p>
+                                    <div class="author-info">
+                                        <img src="http://placehold.it/100x100/f44242/fff&text=👤" alt="Author's photo" class="author-img">
+                                        <h4>John Doe</h4>
+                                        <small>CEO, Company A</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="col-xs-12 col-sm-6 col-md-3">
+                                <div class="testimonial-card">
+                                    <p>"The best solution I've found so far. The team behind it clearly cares about their users, and it shows in the quality of their work."</p>
+                                    <div class="author-info">
+                                        <img src="http://placehold.it/100x100/f44242/fff&text=👤" alt="Author's photo" class="author-img">
+                                        <h4>Jane Smith</h4>
+                                        <small>Marketing Manager</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="col-xs-12 col-sm-6 col-md-3">
+                                <div class="testimonial-card">
+                                    <p>"This service is absolutely amazing! The support team is incredibly responsive and helpful. I highly recommend it to anyone looking for a reliable solution."</p>
+                                    <div class="author-info">
+                                        <img src="http://placehold.it/100x100/f44242/fff&text=👤" alt="Author's photo" class="author-img">
+                                        <h4>Peter Jones</h4>
+                                        <small>Freelance Developer</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="col-xs-12 col-sm-6 col-md-3">
+                                <div class="testimonial-card">
+                                    <p>"Super easy to set up and use. I had it running in minutes, and it's been a game-changer for my small business. Highly recommend!"</p>
+                                    <div class="author-info">
+                                        <img src="http://placehold.it/100x100/f44242/fff&text=👤" alt="Author's photo" class="author-img">
+                                        <h4>Emily White</h4>
+                                        <small>Product Designer</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                         <div class="item">
+                            <div class="col-xs-12 col-sm-6 col-md-3">
+                                <div class="testimonial-card">
+                                    <p>"Excellent value for money. The quality and features you get for the price are unbeatable. I'm a happy customer and will continue to use it."</p>
+                                    <div class="author-info">
+                                        <img src="http://placehold.it/100x100/f44242/fff&text=👤" alt="Author's photo" class="author-img">
+                                        <h4>Michael Brown</h4>
+                                        <small>Small Business Owner</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <a class="left carousel-control" href="#testimonial-carousel" data-slide="prev"><i class="glyphicon glyphicon-chevron-left"></i></a>
+                    <a class="right carousel-control" href="#testimonial-carousel" data-slide="next"><i class="glyphicon glyphicon-chevron-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+    
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+
+    <script>
+        (function(){
+            // Initialize the carousel
+            $('#testimonial-carousel').carousel({ interval: 3000 });
+
+            // This part is for cloning the carousel items to make the "show many, move one" effect work
+            $('.carousel-showmanymoveone .item').each(function(){
+                var itemToClone = $(this);
+                for (var i=1; i < 4; i++) {
+                    itemToClone = itemToClone.next();
+                    if (!itemToClone.length) {
+                        itemToClone = $(this).siblings(':first');
+                    }
+                    itemToClone.children(':first-child').clone()
+                        .addClass("cloneditem-" + (i))
+                        .appendTo($(this));
+                }
+            });
+        }());
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
